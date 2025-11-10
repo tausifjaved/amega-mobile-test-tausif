@@ -1,0 +1,29 @@
+{
+  "name": "amega-test-mobile-tausif",
+  "version": "1.0.0",
+  "description": "Appium test automation for Fundix mobile app",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha test/fundix-test.js --timeout 300000",
+    "test:refactored": "mocha test/fundix-test-refactored.js --timeout 300000",
+    "test:debug": "DEBUG=* mocha test/fundix-test.js --timeout 300000"
+  },
+  "keywords": [
+    "appium",
+    "mobile",
+    "automation",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "webdriverio": "^8.24.0",
+    "@wdio/cli": "^8.24.0"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "@wdio/mocha-framework": "^8.24.0",
+    "@wdio/local-runner": "^8.24.0"
+  }
+}
+
